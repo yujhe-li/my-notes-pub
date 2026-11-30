@@ -18,8 +18,8 @@ jobs:
         uses: tunaitis/contributor-map@v1.1
         with:
           # Name of the repository for which generate the contributor map
-          repository: apache/doris # optional, default is ${{ github.repository }}
+          repository: ClickHouse/ClickHouse # optional, default is ${{ github.repository }}
           # Name of the generated map file
-          output: apache-doris-contributor.svg # optional, default is contributor-map.svg
+          output: clickhouse-clickhouse-contributor.svg # optional, default is contributor-map.svg
           # A list of comma-separated hex triplets to customize the appearance of the map
           # palette: # optional
