@@ -1,0 +1,21 @@
+
+name: Create Contributor Map
+
+on: workflow_dispatch
+  
+jobs:
+  build-and-push-image:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Contributor Map
+        # You may pin to the exact commit or the version.
+        # uses: tunaitis/contributor-map@bf97d201f9b59abe463fa4ef3b5c4478d22f606d
+        uses: tunaitis/contributor-map@v1.1
+        with:
+          # Name of the repository for which generate the contributor map
+          repository: apache/doris # optional, default is ${{ github.repository }}
+          # Name of the generated map file
+          output: apache-doris-contributor.svg # optional, default is contributor-map.svg
+          # A list of comma-separated hex triplets to customize the appearance of the map
+          # palette: # optional
