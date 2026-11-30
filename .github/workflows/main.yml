@@ -9,6 +9,9 @@ jobs:
     
     steps:
       - name: Contributor Map
+        # node.js 20 is retired
+        env:
+          ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true          
         # You may pin to the exact commit or the version.
         # uses: tunaitis/contributor-map@bf97d201f9b59abe463fa4ef3b5c4478d22f606d
         uses: tunaitis/contributor-map@v1.1
